@@ -1,0 +1,154 @@
+/* Professional Theme V2 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* App Background: Deep Corporate Blue/Grey */
+.stApp {
+    background-color: #0e1117;
+    background-image: radial-gradient(at 50% 0%, rgba(56, 189, 248, 0.1) 0%, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.1) 0%, transparent 50%);
+    background-attachment: fixed;
+    color: #f3f4f6;
+}
+
+/* Sidebar Background */
+section[data-testid="stSidebar"] {
+    background-color: #161b22;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Headers */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #d36516 !important;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* Glass Container - Premium Look */
+.glass-container {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Inputs (Sliders, Numbers) */
+.stNumberInput input,
+.stSlider {
+    color: #ffffff;
+}
+
+/* Target Labels in Sidebar to be RED */
+section[data-testid="stSidebar"] .stNumberInput label p {
+    color: #ff4b4b !important;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+div[data-testid="stToolbar"] {
+    visibility: hidden;
+}
+
+/* Buttons - Professional Gradient */
+.stButton>button {
+    background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.stButton>button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Dataframe Styling */
+div[data-testid="stDataFrame"] {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Success/Info Alerts Override */
+.stAlert {
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    color: #d1fae5;
+}
+
+/* Developer Card */
+.developer-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tech-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+    border-radius: 20px;
+    background: rgba(37, 99, 235, 0.15);
+    color: #60a5fa;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+/* Result Text Styling */
+.result-header {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.result-sub {
+    color: #9ca3af;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background-color: transparent !important;
+    color: #ebe5e8 !important;
+    border: 1px solid rgba(13, 167, 44, 0.1);
+    border-radius: 8px;
+}
+
+/* Utility for red text */
+.red-text {
+    color: #ff4b4b !important;
+}
